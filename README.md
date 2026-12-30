@@ -6,6 +6,10 @@ app_port: 7860
 
 # DocuBot
 
+**[Try the live demo on Hugging Face Spaces](https://huggingface.co/spaces/Ria7013/DocuBot)**
+
+The demo searches for matching words and quotes passages directly in your browser. Your PDFs stay on your device. The full app below uses FastAPI and FAISS, with optional OpenAI embeddings and answers.
+
 Ask questions across up to eight text PDFs in one collection. Open a citation to read its passage or expand all four retrieval results to inspect scores. Try the built-in team guide before uploading files.
 
 ## Run on Windows
