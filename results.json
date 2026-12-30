@@ -1,0 +1,29 @@
+{
+  "results": [
+    {
+      "size": 300,
+      "hit_at_4": 1.0,
+      "expected_answer": 1.0,
+      "supported_extracts": 1.0,
+      "mean_ms": 1.823,
+      "estimated_usd": 0
+    },
+    {
+      "size": 500,
+      "hit_at_4": 1.0,
+      "expected_answer": 1.0,
+      "supported_extracts": 1.0,
+      "mean_ms": 4.287,
+      "estimated_usd": 0
+    },
+    {
+      "size": 800,
+      "hit_at_4": 1.0,
+      "expected_answer": 1.0,
+      "supported_extracts": 1.0,
+      "mean_ms": 5.396,
+      "estimated_usd": 0
+    }
+  ],
+  "recommended": 300
+}

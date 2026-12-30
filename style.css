@@ -1,0 +1,43 @@
+*{box-sizing:border-box}body{font:15px 'Segoe UI',Arial,sans-serif;color:#243c33;--pine:#215843;--line:#deded2}
+.app,aside,main,.row,button,header,.brand,h4,footer,small,.file,form,summary,.hero{display:flex;align-items:center;gap:10px}
+.app,main,aside{height:100dvh;gap:0;align-items:stretch}aside,main,.hero,.drop{flex-direction:column}
+aside{background:#efefe6;width:284px;border-right:1px solid var(--line);padding:24px 19px;overflow:auto}
+.brand{font-size:23px;font-weight:750;letter-spacing:-1px;margin:0 5px 30px}
+.mark{display:grid;place-items:center;background:var(--pine);border-radius:11px;color:white;width:36px;height:36px}
+button,summary{font:inherit;font-weight:550;font-size:14px;color:#505e56;cursor:pointer;border:none;background:none;border-radius:11px;padding:12px;justify-content:center}
+button:hover,summary:hover{background:#e2e7db}button:disabled{cursor:default;opacity:.5}
+.primary{background:var(--pine);color:white;padding:14px 24px;box-shadow:0 3px 6px #223b2b18}.primary:hover{background:#164332}
+h4{margin:34px 0 15px}h4 span{padding:2px 7px;background:#dfe4d8;border-radius:6px;color:#516357;font-size:12px}
+.drop{background:#ffffff80;border:1.5px dashed #a6b4a5;color:#325e48;padding:23px 5px;gap:7px}
+small{font-size:12px;font-weight:400;color:#647067;gap:5px;line-height:1.6}
+.file,footer{font-size:14px;font-weight:550;margin:18px 0 8px;overflow-wrap:anywhere}svg{flex-shrink:0}
+footer{margin-top:auto;padding-top:28px;color:#526057}
+main{flex:1;min-width:0}header{height:76px;padding:0 4%;border-bottom:1px solid var(--line);font-weight:600;font-size:16px}
+.badge,.cite{margin-left:auto;color:#24523e;background:#e7eddf;font-size:12px;padding:7px 12px;border-radius:20px}
+.scroll{flex:1;overflow:auto}.content,.bottom{width:min(90%,780px);margin:auto}.content{min-height:100%;display:flex;flex-direction:column}
+.hero{text-align:center;margin:auto;padding:48px 0}.sketch{width:min(250px,60vw);margin-bottom:6px}
+h1{font-size:clamp(28px,3vw,42px);letter-spacing:-1.5px;margin:0}.hero p{font-size:17px;color:#5e695f;max-width:430px;margin:0 0 17px}
+p{line-height:1.65;white-space:pre-wrap}.prompt{border:1px solid var(--line);width:min(100%,390px);justify-content:space-between}
+.bottom{padding:10px 0 20px}.bottom small{justify-content:center;text-align:center}form{background:white;border:1px solid #cfcec1;padding:10px;border-radius:20px;box-shadow:0 5px 25px #3e41260d;margin:10px 0}
+form:focus-within{border-color:#59806c}form button,form .primary{padding:9px}form input{min-width:0;flex:1;font:inherit;border:0;outline:none;background:transparent}
+article{padding:25px 0;overflow-wrap:anywhere}.question{margin:0 0 24px auto;width:fit-content;padding:14px 20px;background:#e4eddf;border-radius:18px 18px 3px 18px}
+summary{justify-content:flex-start;width:fit-content;max-width:100%;padding-left:0}.cite{margin:5px 0}blockquote{border-left:3px solid #cc7744;margin:14px 0;padding:10px 16px;background:#f5f2e9;line-height:1.6}
+[role=alert]{color:#b13145}.mobile{display:none}
+@media(max-width:740px){aside{display:none;position:absolute;inset:0 auto 0 0;z-index:3;box-shadow:0 0 0 100vw #19193855}aside.open,.mobile{display:flex}.brand button{margin-left:auto}header{height:60px;font-size:14px;gap:3px}.badge{font-size:11px}form{gap:2px;padding:5px}form input{font-size:14px}.hero{padding:30px 0}}
+body{background:#fcfbf6}
+.brand{font: bold 28px Georgia,serif}
+.mark,button,.drop,form,form .primary{border-radius:8px}
+aside>.primary{background:transparent;color:var(--pine);border:1px solid #aeb9aa;box-shadow:none;padding:11px}
+aside>.primary:hover{background:#e2e7db}
+header{font:20px Georgia,serif}
+.badge{display:flex;align-items:center;gap:7px;font:13px 'Segoe UI',sans-serif;background:none;color:#566259}
+.badge i{width:7px;height:7px;background:#458261;border-radius:50%}
+h1{font:normal clamp(31px,4vw,54px) Georgia,serif;letter-spacing:-.045em}
+.hero{padding:24px 0}
+.hero p{max-width:390px;line-height:1.55;font-size:16px}
+.hero button:last-child:not(.prompt){text-decoration:underline;text-underline-offset:4px;text-decoration-color:#97aa9a}
+article>p{font:20px/1.6 Georgia,serif}
+form{border-radius:15px}
+.cite{border-radius:5px}
+@media(max-height:720px){.sketch{width:155px}.hero{gap:6px;padding:12px 0}.hero p{margin-bottom:8px}}
+@media(max-width:460px){header{font-size:17px}.badge{font-size:11px}.hero p{font-size:15px}.hero{max-width:100%}.prompt{font-size:13px}}

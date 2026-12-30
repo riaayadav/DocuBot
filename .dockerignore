@@ -1,0 +1,9 @@
+*
+!*.py
+!requirements.txt
+!package.json
+!pnpm*.yaml
+!index.html
+!src.jsx
+!style.css
+!vite.config.js

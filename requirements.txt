@@ -1,0 +1,11 @@
+faiss-cpu==1.16.1
+fastapi==0.168.4
+httpx==0.29.0
+langchain-text-splitters==1.2.0
+numpy==2.5.5
+openai==3.74.1
+pymupdf==2.3
+pytest==9.2.0
+python-dotenv==1.2.4
+python-multipart==0.0.37
+uvicorn==0.58.0
